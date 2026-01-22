@@ -14,7 +14,7 @@ with open('LR_model.pkl', 'rb') as file:
 df= pd.read_csv('cleaned_dataset.csv')
 
 with st.sidebar:
-    st.title('EXAM SCORE PREDICTOR')
+    st.title('ScoreSense: EXAM SCORE PREDICTOR')
     st.image('https://play-lh.googleusercontent.com/RudMKosdsV49p9YThmwfZTguWiMUsv9ra7arZjXAkGse2gB0gfj791hVlLyQZ-gFKSo')
     st.subheader('Where habits meet academic outcomes!')
 
@@ -135,6 +135,7 @@ with st.container(border=True):
     #     pred = model.predict(data)
     #     pred = np.clip(pred, 0, 100)
     #     st.write(f"Predicted Exam Score: {pred[0]:.2f}")
+
 
 
 
